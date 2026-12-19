@@ -94,7 +94,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChief }) =
           <div>
             <div className="hero-art-frame">
               <img
-                src="/images/hero-flywheels.jpg"
+                src="./images/hero-flywheels.jpg"
                 alt="Editorial architectural illustration of three interlocking flywheels representing Humans, AI Agents, and Organization around Customer Value"
               />
               <div className="hero-art-caption">
@@ -203,7 +203,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenChief }) =
             <div>
               <div className="card" style={{ padding: '0.75rem' }}>
                 <img
-                  src="/images/book-cover.jpg"
+                  src="./images/book-cover.jpg"
                   alt="Hardcover book cover of The AI-Native Startup: From Curiosity to Company by Satya Gunampalli"
                   style={{ borderRadius: 'var(--radius-sm)' }}
                 />

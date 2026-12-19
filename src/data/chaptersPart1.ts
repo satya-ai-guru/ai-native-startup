@@ -44,15 +44,15 @@ export const CHAPTERS_PART_1: ChapterData[] = [
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_01_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_01_image1.png',
         caption: 'Figure 1.1 — The unit of progress is a completed learning loop, not a completed feature.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_01_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_01_image2.png',
         caption: 'Figure 1.2 — Founders provide direction; agents execute defined workflows; customers provide evidence.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_01_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_01_image3.png',
         caption: 'Figure 1.3 — Product capability is necessary; insight, distribution, trust, and learning turn it into durable value.',
       },
     ],
@@ -144,15 +144,15 @@ Return a ranked list of uncertainties, a seven-day action plan and explicit cont
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_02_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_02_image1.png',
         caption: 'Figure 2.1 — High agency becomes visible through repeated actions and learning.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_02_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_02_image2.png',
         caption: 'Figure 2.2 — Make uncertainty explicit and choose a reversible test before an irreversible commitment.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_02_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_02_image3.png',
         caption: 'Figure 2.3 — The founder’s personal improvement flywheel.',
       },
     ],
@@ -242,19 +242,19 @@ At the end of the week, help me review actual results, choose one change and rev
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_03_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_03_image1.png',
         caption: 'Figure 3.1 — Illustrative 5-layer agent stack under human direction.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_03_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_03_image2.png',
         caption: 'Figure 3.2 — The delegation loop connecting intent, context, execution, and evaluation.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_03_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_03_image3.png',
         caption: 'Figure 3.3 — Ordered multi-agent workflow exchanging inspectable artifacts.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_03_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_03_image4.png',
         caption: 'Figure 3.4 — Staged autonomy model requiring evidence of quality and controls.',
       },
     ],
@@ -333,19 +333,19 @@ Begin by identifying missing context and material uncertainties. Propose a short
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_04_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_04_image1.png',
         caption: 'Figure 4.1 — Opportunity discovery moves from broad observation to evidence-backed decisions.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_04_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_04_image2.png',
         caption: 'Figure 4.2 — A practical customer problem map.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_04_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_04_image3.png',
         caption: 'Figure 4.3 — Hypothetical bottom-up market sizing using annual customer revenue.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_04_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_04_image4.png',
         caption: 'Figure 4.4 — Evidence strength ladder (payment still does not prove retention or profitable economics).',
       },
     ],
@@ -432,19 +432,19 @@ Return a ranked, source-linked opportunity register, a shortlist of candidates w
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_05_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_05_image1.png',
         caption: 'Figure 5.1 — Three complementary capability areas supported by shared founder behaviors.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_05_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_05_image2.png',
         caption: 'Figure 5.2 — Each founder directs bounded agents and owns verified outcomes.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_05_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_05_image3.png',
         caption: 'Figure 5.3 — Co-founder selection as a progressive evidence-building process.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_05_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_05_image4.png',
         caption: 'Figure 5.4 — Four-week working trial observing collaboration, learning, and accountability.',
       },
     ],
@@ -523,19 +523,19 @@ Propose deliverables, a weekly review and measurable acceptance criteria. Record
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_06_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_06_image1.png',
         caption: 'Figure 6.1 — Three core founder roles share company outcomes while owning distinct areas.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_06_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_06_image2.png',
         caption: 'Figure 6.2 — Defined authority lets ordinary work move fast while consequential decisions get approval.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_06_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_06_image3.png',
         caption: 'Figure 6.3 — The weekly cadence turns goals into experiments, evidence, and new decisions.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_06_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_06_image4.png',
         caption: 'Figure 6.4 — Add capability as evidence and complexity increase.',
       },
     ],
@@ -622,23 +622,23 @@ Prepare the Friday review: intended versus actual outcomes, learning, risks, dec
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_07_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_07_image1.png',
         caption: 'Figure 7.1 — Evidence strengthens as customers demonstrate behavior and commit resources.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_07_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_07_image2.png',
         caption: 'Figure 7.2 — Validation is a series of explicit experiments, not a one-time verdict.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_07_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_07_image3.png',
         caption: 'Figure 7.3 — User, champion, buyer, and gatekeeper may be four distinct people.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_07_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_07_image4.png',
         caption: 'Figure 7.4 — Illustrative single-channel funnel (200 visitors → 1 paid pilot; 0.5%).',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_07_image5.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_07_image5.png',
         caption: 'Figure 7.5 — 30-day demand validation sprint.',
       },
     ],
@@ -725,23 +725,23 @@ Summarize results using actual denominators, cash collected, delivery status and
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_08_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_08_image1.png',
         caption: 'Figure 8.1 — AI-native development connects customer discovery to a verified release and learning cycle.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_08_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_08_image2.png',
         caption: 'Figure 8.2 — Specialized agents contribute to a shared repository; humans approve outcomes.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_08_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_08_image3.png',
         caption: 'Figure 8.3 — 5-component conceptual architecture for the fictional reporting MVP.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_08_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_08_image4.png',
         caption: 'Figure 8.4 — Required human quality gates; critical failures block release.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_08_image5.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_08_image5.png',
         caption: 'Figure 8.5 — 30-day outcome-driven product sprint.',
       },
     ],

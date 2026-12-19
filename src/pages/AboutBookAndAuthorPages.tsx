@@ -31,7 +31,7 @@ export const AboutBookPage: React.FC<NavProps> = ({ onNavigate }) => {
       <div className="grid grid-sidebar" style={{ marginBottom: '2.5rem' }}>
         <div>
           <div className="card" style={{ padding: '0.75rem' }}>
-            <img src="/images/book-cover.jpg" alt="The AI-Native Startup book cover" style={{ borderRadius: 'var(--radius-sm)' }} />
+            <img src="./images/book-cover.jpg" alt="The AI-Native Startup book cover" style={{ borderRadius: 'var(--radius-sm)' }} />
           </div>
           <div className="panel-subtle" style={{ marginTop: '1rem', fontSize: '0.84rem' }}>
             <strong>Central Question:</strong> How can a small team of exceptional individuals, working with increasingly capable AI agents, build a sustainable, profitable, continuously improving company?

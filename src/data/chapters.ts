@@ -287,7 +287,7 @@ export const REVENUE_STAGES: RevenueStageSpec[] = [
 export const AUTHOR_PROFILE = {
   name: 'Satya Gunampalli',
   role: 'AI Transformation Leader, Enterprise Program Executive, Author & Mentor',
-  photoUrl: '/images/satya-gunampalli.jpg',
+  photoUrl: './images/satya-gunampalli.jpg',
   coreMessage: 'Be curious. Take responsibility. Build something useful. Learn from the result. Keep improving.',
   bioParagraphs: [
     'Satya Gunampalli is an AI Transformation Leader, Technical Program Executive, Author, and Mentor with more than 30 years of experience leading complex enterprise technology programs, engineering transformations, and organizational modernization across Fortune 500 companies and mission-critical institutions.',

@@ -34,23 +34,23 @@ export const CHAPTERS_PART_2: ChapterData[] = [
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_09_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_09_image1.png',
         caption: 'Figure 9.1 — Mutually reinforcing evidence of customer value, repeat behavior, and commercial commitment.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_09_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_09_image2.png',
         caption: 'Figure 9.2 — Fictional account-level activation funnel with complete observation windows.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_09_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_09_image3.png',
         caption: 'Figure 9.3 — Hypothetical weekly cohort retention; gray cells are not yet observable.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_09_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_09_image4.png',
         caption: 'Figure 9.4 — Customer learning loop feeding product behavior, evaluations, and experiments.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_09_image5.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_09_image5.png',
         caption: 'Figure 9.5 — Base the next commitment on evidence, not attachment to sunk effort.',
       },
     ],
@@ -137,23 +137,23 @@ Propose one or two bounded experiments with a human owner, baseline, success cri
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_10_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_10_image1.png',
         caption: 'Figure 10.1 — The first 100 customers are a sequence of learning objectives, not a guarantee.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_10_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_10_image2.png',
         caption: 'Figure 10.2 — Commercial loop from relevant prospect to delivered value and learning.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_10_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_10_image3.png',
         caption: 'Figure 10.3 — Fictional founder-led sales funnel measured on one eligible cohort.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_10_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_10_image4.png',
         caption: 'Figure 10.4 — Virtual sales agents accelerate prep while founders own trust and authorization.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_10_image5.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_10_image5.png',
         caption: 'Figure 10.5 — Sales commitments carried through onboarding, verified outcome, and renewal.',
       },
     ],
@@ -240,23 +240,23 @@ Analyze counts, conversion, sales cycle, acquisition effort, customer success an
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_11_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_11_image1.png',
         caption: 'Figure 11.1 — Distribution connects discovery, trust, purchase, first value, and repeat behavior.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_11_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_11_image2.png',
         caption: 'Figure 11.2 — Four complementary distribution motions.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_11_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_11_image3.png',
         caption: 'Figure 11.3 — Content distribution improves through customer evidence, not publishing volume.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_11_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_11_image4.png',
         caption: 'Figure 11.4 — Voluntary product distribution loop connecting realized value to new discovery.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_11_image5.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_11_image5.png',
         caption: 'Figure 11.5 — Bounded AI-enabled GTM team with human claim and budget approvals.',
       },
     ],
@@ -343,23 +343,23 @@ Review results, challenge favorable interpretations, identify constraints and pr
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_12_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_12_image1.png',
         caption: 'Figure 12.1 — Hypothetical monthly account economics ($500 rev, $150 direct, $350 gross, $320 contribution).',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_12_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_12_image2.png',
         caption: 'Figure 12.2 — Measure cost across the entire delivery workflow, including retries and review.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_12_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_12_image3.png',
         caption: 'Figure 12.3 — Illustrative monthly break-even at 50 active accounts ($16K fixed / $320 contribution).',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_12_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_12_image4.png',
         caption: 'Figure 12.4 — Forecast actual timing of cash collections and payments separately from profit.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_12_image5.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_12_image5.png',
         caption: 'Figure 12.5 — Sustainable reinvestment loop driven by retained value and economic surplus.',
       },
     ],
@@ -446,23 +446,23 @@ Identify the largest verified economic constraint and propose a bounded improvem
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_13_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_13_image1.png',
         caption: 'Figure 13.1 — 5-layer reference architecture with governance and evaluation across every layer.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_13_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_13_image2.png',
         caption: 'Figure 13.2 — Workflow contract linking trigger, context, execution, verification, and durable record.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_13_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_13_image3.png',
         caption: 'Figure 13.3 — Cross-functional work travels through approved artifacts, not scattered chats.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_13_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_13_image4.png',
         caption: 'Figure 13.4 — Risk-proportionate autonomy progression.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_13_image5.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_13_image5.png',
         caption: 'Figure 13.5 — Human, agent, and organizational flywheels reinforcing through customer outcomes.',
       },
     ],
@@ -549,23 +549,23 @@ Create a prioritized 30-day experiment plan with named human owners, baseline, c
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_14_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_14_image1.png',
         caption: 'Figure 14.1 — Hiring begins with a constrained business outcome and compares alternatives first.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_14_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_14_image2.png',
         caption: 'Figure 14.2 — Leadership evolves with validated demand, repeatability, and operating complexity.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_14_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_14_image3.png',
         caption: 'Figure 14.3 — Illustrative capability map (reporting reflects real business needs, not prestige).',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_14_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_14_image4.png',
         caption: 'Figure 14.4 — Evaluate demonstrated capability, not just a résumé or polished AI deliverable.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_14_image5.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_14_image5.png',
         caption: 'Figure 14.5 — Develop people and workflows together using customer outcomes as feedback.',
       },
     ],
@@ -654,27 +654,27 @@ Challenge the proposed decision from the perspective of the CEO, CTO, CPO, a cus
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_15_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_15_image1.png',
         caption: 'Figure 15.1 — Seven illustrative revenue stages and the primary capability to develop.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_15_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_15_image2.png',
         caption: 'Figure 15.2 — Acquisition is only the start; activation, retention, and expansion compound value.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_15_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_15_image3.png',
         caption: 'Figure 15.3 — Illustrative pipeline math (400 opps × 25% win × $10K = $1M new ARR).',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_15_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_15_image4.png',
         caption: 'Figure 15.4 — Fictional ARR bridge ($1.0M opening − $100K churn + $150K expansion + $250K new = $1.3M).',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_15_image5.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_15_image5.png',
         caption: 'Figure 15.5 — Growth operating intelligence informing capacity allocation.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_15_image6.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_15_image6.png',
         caption: 'Figure 15.6 — Scale decisions require Market, Economics, Delivery, and Leadership evidence.',
       },
     ],
@@ -763,27 +763,27 @@ Propose a 30/60/90-day roadmap with accountable human owners, approved agent tas
     ],
     diagrams: [
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_16_image1.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_16_image1.png',
         caption: 'Figure 16.1 — The Three Interconnected Improvement Flywheels anchored by customer value.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_16_image2.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_16_image2.png',
         caption: 'Figure 16.2 — Improvement becomes organizational when verified learning updates shared practice.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_16_image3.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_16_image3.png',
         caption: 'Figure 16.3 — Lightweight 5-folder shared startup workspace.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_16_image4.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_16_image4.png',
         caption: 'Figure 16.4 — Three phases of an adaptable first 90 days.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_16_image5.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_16_image5.png',
         caption: 'Figure 16.5 — Strengthen behavioral evidence rather than counting positive comments.',
       },
       {
-        src: '/diagrams/The_AI_Native_Startup_Chapter_16_image6.png',
+        src: './diagrams/The_AI_Native_Startup_Chapter_16_image6.png',
         caption: 'Figure 16.6 — Weekly cadence for a sustainable learning and execution loop.',
       },
     ],
